@@ -8,9 +8,10 @@ for m in range(10):
     media = total / 4 
 
     if media >= 7 :
-        float(print(f'voce esta aprvado :{media}'))
+        (print(f'voce esta aprvado :{media}'))
     elif media >= 5 < 7 :
         print('voce esta de recuperação')
     elif media < 5 :
         print('voce esta reprovado !')
-    
+    else :
+        print('voce erro ate as ordens !')
